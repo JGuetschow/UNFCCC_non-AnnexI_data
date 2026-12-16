@@ -176,7 +176,7 @@ if __name__ == "__main__":
             for cat in fix_cat_using_preceeding:
                 mask = df_this_table.iloc[:, 0] == cat
                 if any(mask):
-                    print(f"Found occurence of category to fix {cat}")
+                    print(f"Found occurrence of category to fix {cat}")
                     indices = np.where(mask)[0]
                     for idx in indices:
                         if (
@@ -366,7 +366,7 @@ if __name__ == "__main__":
     # first the manual replacements
     df_all["category"] = df_all["category"].replace(cat_codes_manual)
 
-    # then the regex repalcements
+    # then the regex replacements
     def repl(m):  # noqa: D103
         return m.group("code")
 

@@ -138,7 +138,7 @@ if __name__ == "__main__":
             # replace category names with typos
             df_current[index_cols[0]] = df_current[index_cols[0]].replace(cat_names_fix)
 
-            # replace empty stings
+            # replace empty strings
             df_current = df_current.replace(values_replacement)
 
             # set index

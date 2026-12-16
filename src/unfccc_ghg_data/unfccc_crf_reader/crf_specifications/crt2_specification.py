@@ -3429,7 +3429,7 @@ CRT2 = {
                 "\\C-PER\\ 3.A.4.h.i. Alpacas y llamas",
                 ["\\IGNORE"],
                 2,
-            ],  # idividual in 3.X tables
+            ],  # individual in 3.X tables
             ["\\C-PER\\ 3.A.4.h.ii. Cuyes", ["3.A.4.h.v.19"], 2],  # guinea pigs
             # Manure Management
             ["3.B. Manure management", ["3.B"], 1],
@@ -4933,7 +4933,7 @@ CRT2 = {
             ["4.F.2. Land converted to other land", ["4.F.2"], 2],
             ["4.G. Harvested wood products (7)", ["4.G"], 1],
             ["4.H. Other (please specify)", ["4.H"], 1],
-            # coomented to find out where they come from
+            # commented to find out where they come from
             # ["Land converted to Settlement", ["4.H.1"]],
             ["\\C-GBR\\ 4.C. Grassland", ["4.H.3"], 2],
             ["\\C-FRA\\ Biogenic NMVOCs from managed forest", ["4.H.4"], 2],

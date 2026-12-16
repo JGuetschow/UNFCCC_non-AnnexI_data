@@ -826,7 +826,7 @@ def gather_datasets(  # noqa: PLR0912, PLR0915
     data_folder
         Folder where the dataset are located
     legacy
-        If True check for legacy datasets, else for new datsets
+        If True check for legacy datasets, else for new datasets
     print_ds
         Print information to stdout
 

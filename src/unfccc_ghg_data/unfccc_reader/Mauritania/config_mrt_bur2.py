@@ -1,7 +1,7 @@
 """Config for Mauritania BUR2
 
 Configuration for reading the Mauritania's BUR2 from pdf.
-Full configuration is contained here including configuraton for conversions to
+Full configuration is contained here including configuration for conversions to
 primap2 data format.
 
 Not nicely structured, just copied from old script as this was integrated under time
@@ -671,7 +671,7 @@ meta_data = {
     "institution": "United Nations Framework Convention on Climate Change (UNFCCC)",
 }
 
-# part 3 fgases defintions
+# part 3 fgases definitions
 table_defs_fgases = {
     1990: [0],
     1995: [1, 2],

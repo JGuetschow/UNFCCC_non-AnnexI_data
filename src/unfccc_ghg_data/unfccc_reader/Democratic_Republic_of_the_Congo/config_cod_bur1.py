@@ -271,7 +271,7 @@ table_defs = {
             "Sources agrégées et émissions sans CO2": "M.3.C.T29",
             # the above is the sum of 1000x 3.C.1 + 3.C.4 + 3.C.7
             # so it's completely unusable, but consistent with data from other tables
-            "Total": "M.AG.T29",  # includes the chaos category above, so it's unsuable
+            "Total": "M.AG.T29",  # includes the chaos category above, so it's unusable
         },
         "drop_rows": [0, 1, 2],
         "header": [
@@ -345,7 +345,7 @@ table_defs = {
         "unit": "Gg",
         "cat_codes_mapping": {
             "Fermentation entérique": "M.3.A.1.T31",  # inconsistent with table 27 for 2017, 2018
-            "Gestion du fumier": "M.3.A.2.T31",  # not consistent wit table 27
+            "Gestion du fumier": "M.3.A.2.T31",  # not consistent with table 27
             "Total": "M.3.A.T31",  # not consistent with table 30
         },
         "drop_rows": [0, 1, 2],

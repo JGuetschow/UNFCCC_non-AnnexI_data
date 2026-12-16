@@ -630,7 +630,7 @@ table_def_trends = {
                 "time": ["∆(1990−2021)", "%2021"],
             }
         },
-    },  # TODO: inconsistent (parially unit problem?)
+    },  # TODO: inconsistent (partially unit problem?)
     "fugitive_gases": {
         "header": "entity",
         "tables": {
@@ -853,7 +853,7 @@ table_def_trends = {
                 ],  # complicated because of different entity. skip for now
             },
         },
-    },  # venting and flaring summed, not compatble with inventory
+    },  # venting and flaring summed, not compatible with inventory
     "oil_trans_gases": {  # NMVOC is in Gg
         "dont_read": True,
         "header": "entity",

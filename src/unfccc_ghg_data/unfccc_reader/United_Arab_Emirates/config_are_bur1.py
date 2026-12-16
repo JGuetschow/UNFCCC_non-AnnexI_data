@@ -153,7 +153,7 @@ category_conversion = {
                 "entity": ["N2O"],
             },
         },
-        "M.AG": {  # consitency check
+        "M.AG": {  # consistency check
             "sources": ["3.A", "M.AG.ELV"],
             "filter": {
                 "entity": ["N2O", "CH4"],

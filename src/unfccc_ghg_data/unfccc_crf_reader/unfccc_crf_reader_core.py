@@ -496,7 +496,7 @@ def read_crf_table_from_file(  # noqa: PLR0912, PLR0915
             all_cats_mapping, table, file_info["party"]
         )
 
-    # prepare index colum information
+    # prepare index column information
     cat_col = table_properties["col_for_categories"]
     index_cols = table_properties["categories"] + [cat_col]
     cols_for_space_stripping = [table_properties["col_for_categories"]]
@@ -576,7 +576,7 @@ def read_crf_table_from_file(  # noqa: PLR0912, PLR0915
     df_header = df_raw.iloc[0 : len(table_properties["header"]) - 1].copy(deep=True)
     df_header.loc[-1] = df_header.columns.to_numpy()
     df_header.index = df_header.index + 1
-    # replace "Unnamed: X" colum names by nan to fill from left in next step
+    # replace "Unnamed: X" column names by nan to fill from left in next step
     df_header = df_header.sort_index()
     df_header = df_header.replace(r"Unnamed: [0-9]{1,2}", np.nan, regex=True)
     header = []
@@ -1277,7 +1277,7 @@ def create_category_tree(
             message = (
                 "More than one category names in mapping rule. "
                 "This is currently not supported. "
-                "Use country specific mappings to incorporte differences in "
+                "Use country specific mappings to incorporate differences in "
                 f"category names. Rule: {mapping}, Country: {country}"
             )
             print(message)

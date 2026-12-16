@@ -43,7 +43,7 @@ from unfccc_ghg_data.unfccc_reader.Singapore.config_sgp_bur5 import (
 )
 
 if __name__ == "__main__":
-    ### genral configuration
+    ### general configuration
     input_folder = downloaded_data_path / "UNFCCC" / "Singapore" / "BUR5"
     output_folder = extracted_data_path / "UNFCCC" / "Singapore"
     if not output_folder.exists():
@@ -140,7 +140,7 @@ if __name__ == "__main__":
             # replace category names with typos
             df_current[index_cols[0]] = df_current[index_cols[0]].replace(cat_names_fix)
 
-            # replace empty stings
+            # replace empty strings
             df_current = df_current.replace(values_replacement)
 
             # set index
@@ -202,7 +202,7 @@ if __name__ == "__main__":
             :, "category"
         ].replace(cat_codes_manual)
 
-        # then the regex repalcements
+        # then the regex replacements
         def repl(m):  # noqa: D103
             return convert_ipcc_code_primap_to_primap2("IPC" + m.group("code"))
 

@@ -2066,7 +2066,7 @@ di_processing_templates = {
             },
         },
     },
-    "MAR": {  # TODO IPPU subsectors chaotic (swap between other and metal prodction)
+    "MAR": {  # TODO IPPU subsectors chaotic (swap between other and metal production)
         "DI2023-05-24": {  # 1994,2000, (2000-2006,2007 needs downscaling), 2010, 2012
             "downscale": {
                 "sectors": {

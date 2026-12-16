@@ -1,6 +1,6 @@
 """Config for South Korea's 2021 and 2022 inventories and BUR4
 
-Partial configuration for camelot adn data aggregation. PRIMAP2 conversion
+Partial configuration for camelot and data aggregation. PRIMAP2 conversion
 config and metadata are define din the reading script
 
 """

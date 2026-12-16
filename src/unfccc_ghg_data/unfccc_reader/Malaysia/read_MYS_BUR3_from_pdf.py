@@ -107,7 +107,7 @@ if __name__ == "__main__":
         # replace category names with typos
         df_current[index_cols[0]] = df_current[index_cols[0]].replace(cat_names_fix)
 
-        # replace empty stings
+        # replace empty strings
         df_current = df_current.replace(values_replacement)
 
         # add entity and unit information
@@ -153,7 +153,7 @@ if __name__ == "__main__":
     # first the manual replacements
     df_all["Categories"] = df_all["Categories"].replace(cat_codes_manual)
 
-    # then the regex repalcements
+    # then the regex replacements
     def repl(m):  # noqa: D103
         return convert_ipcc_code_primap_to_primap2("IPC" + m.group("code"))
 

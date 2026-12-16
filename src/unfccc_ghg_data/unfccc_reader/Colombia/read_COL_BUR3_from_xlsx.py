@@ -160,7 +160,7 @@ if __name__ == "__main__":
     )
     data_raw = data_raw.drop(columns=cat_columns)
 
-    # prepare the dataframe for processig with primap2 functions
+    # prepare the dataframe for processing with primap2 functions
     col_index = pd.MultiIndex.from_tuples(zip(data_raw.iloc[0], data_raw.iloc[1]))
     data_raw.columns = col_index
     data_raw = data_raw.drop(index=data_raw.index[0:2])

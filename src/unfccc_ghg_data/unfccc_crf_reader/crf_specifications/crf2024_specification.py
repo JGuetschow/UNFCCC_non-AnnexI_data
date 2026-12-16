@@ -2035,7 +2035,7 @@ CRF2024 = {
             ["Other mature cattle", ["3.A.1.Bb"], 5],
             ["Growing cattle", ["3.A.1.Bc"], 5],
             ["Option C (country-specific):", ["\\IGNORE"], 4],
-            # all countries not specified explcitly
+            # all countries not specified explicitly
             [
                 "\\C!-AUS-MLT-LUX-POL-SVN-USA\\ Other (as specified in table 3(I).A)",
                 ["3.A.1.C"],

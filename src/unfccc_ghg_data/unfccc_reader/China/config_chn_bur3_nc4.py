@@ -1,7 +1,7 @@
 """Config for China BUR3 and NC4
 
 Configuration for reading the China's NC4 and BUR3 from pdf.
-Full configuration is contained here including configuraton for conversions to
+Full configuration is contained here including configuration for conversions to
 primap2 data format.
 
 NOTE: GWPs are a mixture of AR4 and SAR values (SAR except for HFC-245fa and HFC-365mfc)

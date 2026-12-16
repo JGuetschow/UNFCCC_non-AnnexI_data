@@ -68,7 +68,7 @@ filter_remove_IPCC2006 = {
             "3.C.2",
             "3.C.3",
             "3.C.4",
-            # no direct represenation of "agricultural soils" in IPCC 2006
+            # no direct representation of "agricultural soils" in IPCC 2006
             "3.D",
             # subsectors of 3.D.1. not matching subsectors of 3.C.4 (direct emissions from managed soils)
             # '3.D.1.a.': '3.C.1.a', '3.D.1.b.': '3.C.1.b', '3.D.1.c.': '3.A.4.c', '3.D.1.d.': '3.C.4.d',
