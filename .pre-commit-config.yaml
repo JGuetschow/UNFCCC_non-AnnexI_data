@@ -42,3 +42,9 @@ repos:
     rev: '1.7.0'
     hooks:
       - id: poetry-check
+  
+  - repo: https://github.com/codespell-project/codespell
+    # Configuration for codespell is in .pre-commit-config.yaml
+    rev: v2.4.3
+    hooks:
+    - id: codespell
