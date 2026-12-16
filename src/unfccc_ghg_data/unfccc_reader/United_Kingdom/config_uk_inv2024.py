@@ -203,7 +203,7 @@ coords_value_mapping = {
         "2G2a": "2.G.2.a",  # 2G2_Military_applications
         "2G2b": "2.G.2.b",  # 2G2_Particle_accelerators
         "2G2e": "2.G.2.e",  # 2G2e_Electronics_and_shoes
-        "2G3a": "2.G.3.a",  # 2G3a_Medical aplications
+        "2G3a": "2.G.3.a",  # 2G3a_Medical aplications  # codespell:ignore aplications
         "2G3b": "2.G.3.b",  # 2G3b_N2O_from_product_uses:_Other
         "2G4": "2.G.4",  # 2G4_Other_product_manufacture_and_use
         "3A1a": "3.A.1.Aa",  # 3A1a_Enteric_Fermentation_dairy_cattle
@@ -398,7 +398,7 @@ cat_conversion = {
         "2.G.2.a": "2.G.2.a",  # 2G2_Military_applications
         "2.G.2.b": "2.G.2.b",  # 2G2_Particle_accelerators
         "2.G.2.e": "M.2.G.2.c.i",  # 2G2e_Electronics_and_shoes
-        "2.G.3.a": "2.G.3.a",  # 2G3a_Medical aplications
+        "2.G.3.a": "2.G.3.a",  # 2G3a_Medical aplications  # codespell:ignore aplications
         "2.G.3.b": "2.G.3.c",  # 2G3b_N2O_from_product_uses:_Other
         "2.G.4": "2.G.4",  # 2G4_Other_product_manufacture_and_use
         "3.A.1.Aa": "3.A.1.a.i",  # 3A1a_Enteric_Fermentation_dairy_cattle

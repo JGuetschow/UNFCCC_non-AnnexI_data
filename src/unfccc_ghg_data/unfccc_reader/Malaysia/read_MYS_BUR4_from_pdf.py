@@ -4,7 +4,7 @@ Read Malaysia's BUR3 from pdf
 This script reads data from Malaysia's BUR3
 Data are read from pdf using camelot
 
-Code ist mostly identical to BUR3
+Code is mostly identical to BUR3
 """
 
 import camelot

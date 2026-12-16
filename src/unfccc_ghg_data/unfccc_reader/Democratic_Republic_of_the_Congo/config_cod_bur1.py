@@ -416,7 +416,7 @@ table_defs = {
             ],
         ],
     },
-    "Tableau_34": {  # Émissions directes de N20 dues à la gestion du fumier de 2000 à 2019
+    "Tableau_34": {  # Émissions directes de N20 dues à la gestion du fumier de 2000 à 2019  # codespell:ignore directes
         "tables": [13, 14],
         "rows_to_fix": {},
         "add_coords_defaults": {

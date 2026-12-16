@@ -131,7 +131,7 @@ if __name__ == "__main__":
     # ##############
 
     df_inventory = pd.read_csv(input_folder / inventory_file_csv)
-    # bring unit and entity infor in standard NIR format
+    # bring unit and entity info in standard NIR format
     df_inventory = pm2.pm2io.nir_add_unit_information(df_inventory, **unit_info)
     # set index and convert to long format
     entities = df_inventory.columns.get_level_values(0).to_numpy()

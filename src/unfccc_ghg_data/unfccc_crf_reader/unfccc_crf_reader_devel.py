@@ -334,7 +334,7 @@ def read_year_to_test_specs(  # noqa: PLR0912, PLR0915
                 output_folder / f"{data_year}_unknown_categories_"
                 f"{today.strftime('%Y-%m-%d')}.csv"
             )
-        print(f"Unknown rows found. Savin log to {log_location}")
+        print(f"Unknown rows found. Saving log to {log_location}")
         save_unknown_categories_info(unknown_categories, log_location)
 
     # TODO function for the next four blocks as they are very similar

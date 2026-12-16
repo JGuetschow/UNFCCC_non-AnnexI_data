@@ -1285,7 +1285,7 @@ def create_category_tree(
         current_cat = current_cat[0]
 
         if current_cat_level == last_cat_info["level"]:
-            # cat has the same level as preceeding one, so no change to
+            # cat has the same level as preceding one, so no change to
             # parent node
             category_tree.create_node(
                 current_cat, idx, parent=parent_info[-1]["id"], data=mapping

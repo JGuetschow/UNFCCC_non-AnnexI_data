@@ -4740,7 +4740,7 @@ CRT1 = {
             ["3.D.1.f. Cultivation of organic soils (i.e. histosols) (2)", ["3.D.a.6"]],
             ["\\C!-PAK\\ 3.D.1.g. Other", ["3.D.a.7"]],
             [
-                "\\C-PAK\\ 3.D.1.g. Other (Urine and dung deposited by sheep and othe animals)",
+                "\\C-PAK\\ 3.D.1.g. Other (Urine and dung deposited by sheep and othe animals)",  # codespell:ignore othe
                 ["3.D.a.7"],
             ],
             ["3.D.2. Indirect N2O Emissions from managed soils", ["3.D.b"]],

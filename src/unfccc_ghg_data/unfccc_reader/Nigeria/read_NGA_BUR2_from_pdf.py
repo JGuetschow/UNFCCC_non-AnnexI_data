@@ -184,7 +184,7 @@ if __name__ == "__main__":
             )
             df_this_table[col][df_this_table[col].isna()] = "NaN"
 
-        # metadta in forst col instread of index
+        # metadta in first col instread of index
         df_this_table = df_this_table.reset_index()
         df_this_table = df_this_table.rename(columns={"index": "Year"})
 

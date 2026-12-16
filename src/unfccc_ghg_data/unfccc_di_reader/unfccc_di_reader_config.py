@@ -375,7 +375,7 @@ cat_conversion = {
 }
 
 di_processing_templates = {
-    # templates fro the DI processing. Most processing rules will apply to several
+    # templates for the DI processing. Most processing rules will apply to several
     # versions. So we store them here and refer to them in the processing info dict
     # general templates
     "general": {
@@ -2026,7 +2026,7 @@ di_processing_templates = {
             },
         },
     },
-    # LKA: 1994, 2000. a bit inconsisten in subsectrs (all emissions in "other in
+    # LKA: 1994, 2000. a bit inconsistent in subsectors (all emissions in "other in
     # 1994 for some sectors)
     "LSO": {
         "DI2023-05-24": {  # 1994,2000, 2000 needs downscaling
@@ -2081,7 +2081,7 @@ di_processing_templates = {
                         "basket_contents": ["5.A", "5.B"],
                         "entities": [f"KYOTOGHG ({gwp_to_use})"],
                         "dim": "category (BURDI)",
-                        "tolerance": 0.018,  # LULUCF data inconstent in 2012
+                        "tolerance": 0.018,  # LULUCF data inconsistent in 2012
                     },
                 },
                 "entities": {
@@ -2338,7 +2338,7 @@ di_processing_templates = {
             },
         }
     },
-    # NAM: more adat in BUR 2, 3
+    # NAM: more data in BUR 2, 3
     # NER: 1990, 2000, 2008
     # NGA: miore data in NIR
     # NIC: 1994, 2000: LU data inconsistent (5.A missing in 2000)

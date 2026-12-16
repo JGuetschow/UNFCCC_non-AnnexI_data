@@ -487,7 +487,7 @@ inv_conf_per_sector = {
         "col_to_use": 5,
         "rows_to_fix": {
             7: [
-                "3.C.1 - Emiss",
+                "3.C.1 - Emiss",  # codespell:ignore emiss
             ],
         },
         "year_column": "Year",

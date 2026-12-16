@@ -721,7 +721,7 @@ unit_info_fgases = {
 
 first_ignore_cat_fgases = "Émissions en unité équivalent CO2 (Gg Eq-CO2)"
 cats_remove_fgases = [
-    "Facteurs de conversion  équivalent CO2 [GWP du SAR sur 100 ans ]"
+    "Facteurs de conversion  équivalent CO2 [GWP du SAR sur 100 ans ]"  # codespell:ignore ans
 ]
 
 entities_to_remove_fgases = ["Total HFCs", "Total PFCs"]
@@ -785,7 +785,7 @@ proc_info_country = {
             "0": {
                 "sources": ["1", "2", "3", "4"],
                 # 'name': 'National Total'
-            },  # neede for fgases only
+            },  # needed for fgases only
         },
     },
     "remove_ts": {

@@ -83,7 +83,7 @@ def get_unfccc_submission_info(  # noqa: PLR0912, PLR0915
                     kind = None
 
         # TODO: might improve speed by first searching for class="document-line"
-        #  and then operating on thie resulting subtree for the info
+        #  and then operating on the resulting subtree for the info
         try:
             subtree = html.find_all(
                 class_="field field--name-field-document-country "

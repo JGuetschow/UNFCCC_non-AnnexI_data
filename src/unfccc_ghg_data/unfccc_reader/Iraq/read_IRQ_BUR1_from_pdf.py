@@ -175,7 +175,7 @@ if __name__ == "__main__":
         for table in tables_inventory[1:]:
             df_inventory = pd.concat([df_inventory, table.df])
 
-        # reset the index because we have double valuesa fter concatenation
+        # reset the index because we have double values after concatenation
         df_inventory = df_inventory.reset_index(drop=True)
 
         # merge header rows where necessary

@@ -105,7 +105,7 @@ fix_cat_names = {
 header_long = ["orig_cat_name", "entity", "unit", "time", "data"]
 
 # manual category codes
-### TODO: need sector mapping that also uses preceeding cat at G. Other () is present twice
+### TODO: need sector mapping that also uses preceding cat at G. Other () is present twice
 cat_codes_manual = {
     "Total national emissions and removals": "0",
     "1. Energy": "1",
