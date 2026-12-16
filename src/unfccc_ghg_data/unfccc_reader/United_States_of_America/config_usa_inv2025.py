@@ -215,7 +215,7 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guetschow.de",
     "title": "Inventory of U.S. Greenhouse Gas Emissions and Sinks: 1990-2023",
-    "comment": "Read fom csv files by Johannes Gütschow",
+    "comment": "Read from csv files by Johannes Gütschow",
     "institution": "United States Environmental Protection Agency",
 }
 

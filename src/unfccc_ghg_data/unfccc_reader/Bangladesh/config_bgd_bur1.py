@@ -65,7 +65,7 @@ meta_data = {
     "rights": "",  # unknown
     "contact": "daniel-busch@climate-resource.de",
     "title": "Bangladesh. Biennial update report (BUR). BUR1",
-    "comment": "Read fom pdf by Daniel Busch",
+    "comment": "Read from pdf by Daniel Busch",
     "institution": "UNFCCC",
 }
 

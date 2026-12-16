@@ -108,7 +108,7 @@ if __name__ == "__main__":
         "contact": "mail@johannes-guetschow.de",
         "title": "Montenegro. Biennial update report (BUR). "
         "BUR 3. National inventory report.",
-        "comment": "Read fom pdf file by Johannes Gütschow",
+        "comment": "Read from pdf file by Johannes Gütschow",
         "institution": "United Nations Framework Convention on Climate Change (UNFCCC)",
     }
 

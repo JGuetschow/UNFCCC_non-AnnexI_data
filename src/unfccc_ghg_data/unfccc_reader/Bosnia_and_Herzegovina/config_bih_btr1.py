@@ -47,7 +47,7 @@ meta_data = {
     "contact": "mail@johannes-guetschow.de",
     "title": "Bosnia and Herzegovina. 2024 Biennial Transparency Report (BTR). BTR1. "
     "National Communications (NC). NC5",
-    "comment": "Read fom pdf by Johannes Gütschow",
+    "comment": "Read from pdf by Johannes Gütschow",
     "institution": "UNFCCC",
 }
 

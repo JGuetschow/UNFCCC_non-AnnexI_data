@@ -257,3 +257,21 @@ unauthorized_licenses = [
     "gpl v1",
     "gplv1",
 ]
+
+[tool.codespell]
+# Ref: https://github.com/codespell-project/codespell#using-a-config-file
+# datasets, extracted_data, downloaded_data, legacy_data: data products and
+# generated metadata (yaml/json/csv/nc) produced by the readers; typos there
+# originate in source code and are fixed on regeneration.
+skip = '.git,.git-meta,.gitignore,.gitattributes,.*cache,.venv,.tox,.eggs,*.egg-info,__pycache__,*.pdf,*.lock,*.svg,datasets,extracted_data,downloaded_data,legacy_data'
+check-hidden = true
+# Ignore URLs (parts of domain names get flagged otherwise)
+ignore-regex = 'https?://\S+'
+# tha, caf, nam, som: ISO3 country codes (Thailand, Central African Republic,
+#   Namibia, Somalia); nam also covers "Viet Nam"
+# sav: PRIMAP category code M.3.C.1.SAV (savannah burning)
+# ore, fallow: legitimate words ("Ore mines", "fallow season")
+# oter, accidential, doble, sheeps, changee, emision: category names copied
+#   verbatim from country submissions (CRF/CRT tables, csv headers, Spanish
+#   text) which must match the source data exactly
+ignore-words-list = 'tha,caf,nam,som,sav,ore,fallow,oter,accidential,doble,sheeps,changee,emision'

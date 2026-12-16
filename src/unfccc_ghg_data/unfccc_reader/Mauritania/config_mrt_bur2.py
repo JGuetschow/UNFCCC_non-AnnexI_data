@@ -1,7 +1,7 @@
 """Config for Mauritania BUR2
 
 Configuration for reading the Mauritania's BUR2 from pdf.
-Full configuration is contained here including configuraton for conversions to
+Full configuration is contained here including configuration for conversions to
 primap2 data format.
 
 Not nicely structured, just copied from old script as this was integrated under time
@@ -667,11 +667,11 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guetschow.de",
     "title": "République Islamique de Mauritanie - RAPPORT NATIONAL DES INVENTAIRES DES GAZ A EFFET DE SERRE - RNI",
-    "comment": "Read fom pdf file (Mauritania BUR 2 - NIR Annexes - May 2020.pdf) by Johannes Gütschow. ",
+    "comment": "Read from pdf file (Mauritania BUR 2 - NIR Annexes - May 2020.pdf) by Johannes Gütschow. ",
     "institution": "United Nations Framework Convention on Climate Change (UNFCCC)",
 }
 
-# part 3 fgases defintions
+# part 3 fgases definitions
 table_defs_fgases = {
     1990: [0],
     1995: [1, 2],
@@ -721,7 +721,7 @@ unit_info_fgases = {
 
 first_ignore_cat_fgases = "Émissions en unité équivalent CO2 (Gg Eq-CO2)"
 cats_remove_fgases = [
-    "Facteurs de conversion  équivalent CO2 [GWP du SAR sur 100 ans ]"
+    "Facteurs de conversion  équivalent CO2 [GWP du SAR sur 100 ans ]"  # codespell:ignore ans
 ]
 
 entities_to_remove_fgases = ["Total HFCs", "Total PFCs"]
@@ -785,7 +785,7 @@ proc_info_country = {
             "0": {
                 "sources": ["1", "2", "3", "4"],
                 # 'name': 'National Total'
-            },  # neede for fgases only
+            },  # needed for fgases only
         },
     },
     "remove_ts": {

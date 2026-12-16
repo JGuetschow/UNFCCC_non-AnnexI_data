@@ -3406,7 +3406,7 @@ CRT1 = {
                 "\\C-PER\\ 3.A.4.h.i. Alpacas y llamas",
                 ["\\IGNORE"],
                 2,
-            ],  # idividual in 3.X tables
+            ],  # individual in 3.X tables
             ["\\C-PER\\ 3.A.4.h.ii. Cuyes", ["3.A.4.h.v.19"], 2],  # guinea pigs
             # Manure Management
             ["3.B. Manure management", ["3.B"], 1],
@@ -4740,7 +4740,7 @@ CRT1 = {
             ["3.D.1.f. Cultivation of organic soils (i.e. histosols) (2)", ["3.D.a.6"]],
             ["\\C!-PAK\\ 3.D.1.g. Other", ["3.D.a.7"]],
             [
-                "\\C-PAK\\ 3.D.1.g. Other (Urine and dung deposited by sheep and othe animals)",
+                "\\C-PAK\\ 3.D.1.g. Other (Urine and dung deposited by sheep and othe animals)",  # codespell:ignore othe
                 ["3.D.a.7"],
             ],
             ["3.D.2. Indirect N2O Emissions from managed soils", ["3.D.b"]],
@@ -4914,7 +4914,7 @@ CRT1 = {
             ["4.F.2. Land converted to other land", ["4.F.2"], 2],
             ["4.G. Harvested wood products (7)", ["4.G"], 1],
             ["4.H. Other (please specify)", ["4.H"], 1],
-            # coomented to find out where they come from
+            # commented to find out where they come from
             # ["Land converted to Settlement", ["4.H.1"]],
             ["\\C-GBR\\ 4.C. Grassland", ["4.H.3"], 2],
             ["\\C-FRA\\ Biogenic NMVOCs from managed forest", ["4.H.4"], 2],

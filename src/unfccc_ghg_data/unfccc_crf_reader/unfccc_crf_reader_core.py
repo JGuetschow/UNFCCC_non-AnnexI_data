@@ -164,7 +164,7 @@ def convert_crf_table_to_pm2if(  # noqa: PLR0912, PLR0913, PLR0915
         "rights": "",
         "contact": "mail@johannes-guetschow.de",
         "title": title,
-        "comment": "Read fom xlsx file by Johannes Gütschow",
+        "comment": "Read from xlsx file by Johannes Gütschow",
         "institution": "United Nations Framework Convention on Climate Change "
         "(www.unfccc.int)",
     }
@@ -496,7 +496,7 @@ def read_crf_table_from_file(  # noqa: PLR0912, PLR0915
             all_cats_mapping, table, file_info["party"]
         )
 
-    # prepare index colum information
+    # prepare index column information
     cat_col = table_properties["col_for_categories"]
     index_cols = table_properties["categories"] + [cat_col]
     cols_for_space_stripping = [table_properties["col_for_categories"]]
@@ -576,7 +576,7 @@ def read_crf_table_from_file(  # noqa: PLR0912, PLR0915
     df_header = df_raw.iloc[0 : len(table_properties["header"]) - 1].copy(deep=True)
     df_header.loc[-1] = df_header.columns.to_numpy()
     df_header.index = df_header.index + 1
-    # replace "Unnamed: X" colum names by nan to fill from left in next step
+    # replace "Unnamed: X" column names by nan to fill from left in next step
     df_header = df_header.sort_index()
     df_header = df_header.replace(r"Unnamed: [0-9]{1,2}", np.nan, regex=True)
     header = []
@@ -1277,7 +1277,7 @@ def create_category_tree(
             message = (
                 "More than one category names in mapping rule. "
                 "This is currently not supported. "
-                "Use country specific mappings to incorporte differences in "
+                "Use country specific mappings to incorporate differences in "
                 f"category names. Rule: {mapping}, Country: {country}"
             )
             print(message)
@@ -1285,7 +1285,7 @@ def create_category_tree(
         current_cat = current_cat[0]
 
         if current_cat_level == last_cat_info["level"]:
-            # cat has the same level as preceeding one, so no change to
+            # cat has the same level as preceding one, so no change to
             # parent node
             category_tree.create_node(
                 current_cat, idx, parent=parent_info[-1]["id"], data=mapping

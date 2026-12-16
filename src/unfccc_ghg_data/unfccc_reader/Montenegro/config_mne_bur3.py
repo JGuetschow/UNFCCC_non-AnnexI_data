@@ -1,6 +1,6 @@
 """Config for Montenegro's BUR3
 
-Partial configuration for camelot adn data aggregation. PRIMAP2 conversion
+Partial configuration for camelot and data aggregation. PRIMAP2 conversion
 config and metadata are define din the reading script
 
 """

@@ -683,7 +683,7 @@ graph_data = {
 }
 
 LULUCF_graph_data = {
-    "4": {  # page 313: 5, CO2 emissions ans removals
+    "4": {  # page 313: 5, CO2 emissions and removals
         "years": range(2000, 2023),
         "known_data": [  # tables 2-183, 2-184
             ["entity", "unit", "2021", "2022"],
@@ -1557,7 +1557,7 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guetschow.de",
     "title": "Thailand. 2024 Biennial Transparency Report (BTR). BTR1.",
-    "comment": "Read fom pdf by Johannes Gütschow",
+    "comment": "Read from pdf by Johannes Gütschow",
     "institution": "UNFCCC",
 }
 

@@ -10,7 +10,7 @@ data in the main tables only includes emissions and removals from forestry (and
 cropland, though the data from cropland are also reported as emissions from forests
 in some tables.).
 
-GWP values are not consistent between the tables and in case ot table 29 even within
+GWP values are not consistent between the tables and in case of table 29 even within
 the table. Table 5 uses AR5 GWPs, Table 16 uses AR4 GWPS, Table 29 uses AR4 GWPs for
 livestock CH4 and SAR GWPs for livestock N2O. Table 30 probably uses SAR GWPs for CH4
 and AR5 GWPs for N2O (as the data are inconsistent with other tables it is not

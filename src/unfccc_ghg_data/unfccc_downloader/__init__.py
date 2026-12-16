@@ -1,7 +1,7 @@
 """
 Download submissions from the UNFCCC website
 
-Collection of scripts and helper functions to download different types of sumbissions
+Collection of scripts and helper functions to download different types of submissions
 from the UNFCCC website.
 """
 

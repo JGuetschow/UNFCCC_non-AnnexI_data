@@ -108,7 +108,7 @@ def process_UNFCCC_DI_for_country(  # noqa: PLR0913
     entities_to_ignore (list[str])
         List of entities to ignore
     gas_baskets: dict[str, list[str]]
-        Dictionary of gas baskets to build. List elemnts are the individual gases
+        Dictionary of gas baskets to build. List elements are the individual gases
     filter_dims: dict[str, list[str]] | None = None
         filter data before processing. Filter is in the format taken by PRIMAP2's
         ds.pr.loc[] functionality
@@ -271,5 +271,5 @@ def process_UNFCCC_DI_for_country_group(
     # save the data
     save_DI_dataset(data_all, raw=False, annexI=annexI)
     print(data_all.coords["scenario (Process_Date)"].values)
-    print(f"Errors occured for countries: {exception_countries}")
+    print(f"Errors occurred for countries: {exception_countries}")
     return data_all

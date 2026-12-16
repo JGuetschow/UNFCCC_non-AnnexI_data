@@ -37,7 +37,7 @@ from .unfccc_crf_reader_devel import (
 from .util import NoCRFFilesError, all_crf_countries
 
 # functions:
-# * testing fucntions
+# * testing functions
 # ** read one or more table(s) for all countries
 #    (and a if desired only a single year) and write
 #    output files with missing sectors etc
@@ -219,7 +219,7 @@ def read_crf_for_country(  # noqa: PLR0912, PLR0913, PLR0915
                     }
                 else:
                     meta_data_input = {
-                        "title": f"National Invetory data submitted in "
+                        "title": f"National Inventory data submitted in "
                         f"{submission_year} to the UNFCCC in the {type_name} "
                         f"({submission_type}) by {country_name}. "
                         f"Submission version: {date_or_version}"

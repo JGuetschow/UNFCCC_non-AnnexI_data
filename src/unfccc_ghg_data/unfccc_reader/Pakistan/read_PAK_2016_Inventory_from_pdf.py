@@ -1,5 +1,5 @@
 """
-Read Pakistan's 2016 Invetory from pdf
+Read Pakistan's 2016 Inventory from pdf
 
 
 """

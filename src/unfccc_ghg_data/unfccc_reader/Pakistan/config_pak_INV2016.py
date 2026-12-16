@@ -105,7 +105,7 @@ fix_cat_names = {
 header_long = ["orig_cat_name", "entity", "unit", "time", "data"]
 
 # manual category codes
-### TODO: need sector mapping that also uses preceeding cat at G. Other () is present twice
+### TODO: need sector mapping that also uses preceding cat at G. Other () is present twice
 cat_codes_manual = {
     "Total national emissions and removals": "0",
     "1. Energy": "1",
@@ -200,7 +200,7 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guetschow.de",
     "title": "Greenhouse Gas Emission Inventory of Pakistan for the Year 2011-2012",
-    "comment": "Read fom pdf by Johannes Gütschow",
+    "comment": "Read from pdf by Johannes Gütschow",
     "institution": "Global Change Impact Studies Centre, "
     "Ministry of Climate Change, Islamabad, Pakistan",
 }

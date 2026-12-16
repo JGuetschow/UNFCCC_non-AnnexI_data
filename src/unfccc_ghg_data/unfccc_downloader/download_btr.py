@@ -174,7 +174,7 @@ if __name__ == "__main__":
                         zipped_file.extractall(str(local_filename.parent))
                         print(f"Extracted {len(zipped_file.namelist())} files.")
                         zipped_file.close()
-                    # TODO Better error logging/visibilty
+                    # TODO Better error logging/visibility
                     except zipfile.BadZipFile:
                         print(
                             f"Error while trying to extract "

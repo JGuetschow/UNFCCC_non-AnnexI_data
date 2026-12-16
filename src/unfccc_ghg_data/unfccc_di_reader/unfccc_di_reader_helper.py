@@ -185,7 +185,7 @@ def get_input_and_output_files_for_country_DI(  # noqa: PLR0912
                 # also get the file with the actual data
                 input_file.append(input_file[0].readlink())
             else:
-                # DI processing input files wit date labels should always be symlinks
+                # DI processing input files with date labels should always be symlinks
                 # to the files with hashes holding the actual data.
                 raise (
                     ValueError,

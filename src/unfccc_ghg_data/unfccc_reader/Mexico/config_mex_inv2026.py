@@ -127,7 +127,7 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guetschow.de",
     "title": "Mexico INVENTARIO NACIONAL DE EMISIONES DE GASES Y COMPUESTOS DE EFECTO INVERNADERO (INEGYCEI)",
-    "comment": "Read fom xlsx by Johannes Gütschow",
+    "comment": "Read from xlsx by Johannes Gütschow",
     "institution": "UNFCCC",
 }
 

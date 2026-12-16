@@ -1,0 +1,1 @@
+Added spell checking with [codespell](https://github.com/codespell-project/codespell) (CI workflow and pre-commit hook) and fixed typos in code comments, docstrings and in the metadata written into datasets (`comment: Read from ...`, `title: National Inventory data ...`).

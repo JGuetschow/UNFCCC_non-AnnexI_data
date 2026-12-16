@@ -42,7 +42,7 @@ trend_table_def = {
             "From Industrial processes",
             "From Agriculture",
         ],  # ignore the waste time series as they don't cover the full sector
-        # and lead to problems becaus eof the methodology chnage in the inventory
+        # and lead to problems because of the methodology change in the inventory
     },
     "N2O": {
         "tables": [6],
@@ -246,7 +246,7 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guestchow.de",
     "title": "Israel. Biennial update report (BUR). BUR2",
-    "comment": "Read fom pdf by Johannes Gütschow",
+    "comment": "Read from pdf by Johannes Gütschow",
     "institution": "UNFCCC",
 }
 

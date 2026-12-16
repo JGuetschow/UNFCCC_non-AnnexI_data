@@ -499,7 +499,7 @@ meta_data = {
     "contact": "mail@johannes-guetschow.de",
     "title": "Singapore's Fifth National Communication and Fifth Biannial Update "
     "Report",
-    "comment": "Read fom pdf file by Johannes Gütschow",
+    "comment": "Read from pdf file by Johannes Gütschow",
     "institution": "United Nations Framework Convention on Climate Change (UNFCCC)",
 }
 

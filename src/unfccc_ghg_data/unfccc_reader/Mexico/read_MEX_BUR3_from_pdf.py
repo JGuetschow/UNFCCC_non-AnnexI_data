@@ -102,7 +102,7 @@ if __name__ == "__main__":
         "rights": "",
         "contact": "mail@johannes-guetschow.de",
         "title": "Mexico. Biennial update report (BUR). BUR3",
-        "comment": "Read fom pdf by Johannes Gütschow",
+        "comment": "Read from pdf by Johannes Gütschow",
         "institution": "UNFCCC",
     }
 

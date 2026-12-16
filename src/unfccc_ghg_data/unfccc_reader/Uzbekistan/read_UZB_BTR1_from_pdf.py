@@ -418,7 +418,7 @@ if __name__ == "__main__":
 # NIR tables for 1990, 2010, 2021 on page 187-208
 # trend tables:
 # precursors not listed, but also available
-# mot all detail tables listed
+# not all detail tables listed
 # [X] Total for main gases: 21
 # [X] KyotoGHG for main sectors: 23
 # [X] gases for energy sector totals: 29

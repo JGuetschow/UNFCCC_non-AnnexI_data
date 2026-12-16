@@ -126,7 +126,7 @@ if __name__ == "__main__":
         "rights": "",
         "contact": "mail@johannes-guetschow.de",
         "title": "Republic of Korea: National Greenhouse Gas Inventory Report 2023",
-        "comment": "Read fom xlsx file by Johannes Gütschow",
+        "comment": "Read from xlsx file by Johannes Gütschow",
         "institution": "Republic of Korea, Ministry of Environment, Greenhouse "
         "Gas Inventory and Research Center",
     }

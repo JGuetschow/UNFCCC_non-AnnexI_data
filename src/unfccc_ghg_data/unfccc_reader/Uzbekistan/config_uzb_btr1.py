@@ -630,7 +630,7 @@ table_def_trends = {
                 "time": ["∆(1990−2021)", "%2021"],
             }
         },
-    },  # TODO: inconsistent (parially unit problem?)
+    },  # TODO: inconsistent (partially unit problem?)
     "fugitive_gases": {
         "header": "entity",
         "tables": {
@@ -853,7 +853,7 @@ table_def_trends = {
                 ],  # complicated because of different entity. skip for now
             },
         },
-    },  # venting and flaring summed, not compatble with inventory
+    },  # venting and flaring summed, not compatible with inventory
     "oil_trans_gases": {  # NMVOC is in Gg
         "dont_read": True,
         "header": "entity",
@@ -2760,7 +2760,7 @@ config_general = {
         "references": "https://unfccc.int/documents/640099",
         "contact": "mail@johannes-guetschow.de",
         "title": "NATIONAL REPORT - Inventory of anthropogenic emissions sources and sinks of greenhouse gases in the Republic of Uzbekistan 1990-2021",
-        "comment": "Read fom pdf file by Johannes Gütschow",
+        "comment": "Read from pdf file by Johannes Gütschow",
         "institution": "United Nations Framework Convention on Climate Change (UNFCCC)",
     },
 }

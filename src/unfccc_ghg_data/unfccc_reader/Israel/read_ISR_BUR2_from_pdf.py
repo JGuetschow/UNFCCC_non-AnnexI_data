@@ -44,7 +44,7 @@ from unfccc_ghg_data.unfccc_reader.Israel.config_isr_bur2 import (
 )
 
 if __name__ == "__main__":
-    ### genral configuration
+    ### general configuration
     input_folder = downloaded_data_path / "UNFCCC" / "Israel" / "BUR2"
     output_folder = extracted_data_path / "UNFCCC" / "Israel"
     if not output_folder.exists():

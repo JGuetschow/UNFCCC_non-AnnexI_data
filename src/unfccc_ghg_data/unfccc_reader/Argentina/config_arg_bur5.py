@@ -1,7 +1,7 @@
 """Config for Argentina BUR5
 
 Configuration for reading the inventory files underlying Argentina's BUR 5.
-Full configuration is contained here including configuraton for  conversions to
+Full configuration is contained here including configuration for  conversions to
 primap2 data format.
 """
 
@@ -64,7 +64,7 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guetschow.de",
     "title": "",
-    "comment": "Read fom pcsv file by Johannes Gütschow",
+    "comment": "Read from pcsv file by Johannes Gütschow",
     "institution": "United Nations Framework Convention on Climate Change (UNFCCC)",
 }
 

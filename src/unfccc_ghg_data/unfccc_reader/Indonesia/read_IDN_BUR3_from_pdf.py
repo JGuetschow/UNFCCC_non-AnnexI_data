@@ -111,7 +111,7 @@ if __name__ == "__main__":
         "rights": "",
         "contact": "mail@johannes-guestchow.de",
         "title": "Indonesia. Biennial update report (BUR). BUR3",
-        "comment": "Read fom pdf by Johannes Gütschow",
+        "comment": "Read from pdf by Johannes Gütschow",
         "institution": "UNFCCC",
     }
 

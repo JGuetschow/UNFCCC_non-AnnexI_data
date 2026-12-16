@@ -826,7 +826,7 @@ def gather_datasets(  # noqa: PLR0912, PLR0915
     data_folder
         Folder where the dataset are located
     legacy
-        If True check for legacy datasets, else for new datsets
+        If True check for legacy datasets, else for new datasets
     print_ds
         Print information to stdout
 
@@ -1079,7 +1079,7 @@ def auto_fix_rows(
     combines each row with the following rows if the given column is empty for the
     following row. It only produces sensible results if the rows are split such that
     there is a column where only the first row contains data.
-    Example: a short category code is always in the forst row while the long category
+    Example: a short category code is always in the first row while the long category
     name is split over several rows. In this case we can use this function on the
     category code column.
     For more complicated cases use the `fix_rows` function.

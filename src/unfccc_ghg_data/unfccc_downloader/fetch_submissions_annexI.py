@@ -1,5 +1,5 @@
 """
-Get UNFCCC submissons for AnnexI countries (National Inventory Submissions)
+Get UNFCCC submissions for AnnexI countries (National Inventory Submissions)
 """
 
 import argparse

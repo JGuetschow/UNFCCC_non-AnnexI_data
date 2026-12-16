@@ -271,7 +271,7 @@ table_defs = {
             "Sources agrégées et émissions sans CO2": "M.3.C.T29",
             # the above is the sum of 1000x 3.C.1 + 3.C.4 + 3.C.7
             # so it's completely unusable, but consistent with data from other tables
-            "Total": "M.AG.T29",  # includes the chaos category above, so it's unsuable
+            "Total": "M.AG.T29",  # includes the chaos category above, so it's unusable
         },
         "drop_rows": [0, 1, 2],
         "header": [
@@ -345,7 +345,7 @@ table_defs = {
         "unit": "Gg",
         "cat_codes_mapping": {
             "Fermentation entérique": "M.3.A.1.T31",  # inconsistent with table 27 for 2017, 2018
-            "Gestion du fumier": "M.3.A.2.T31",  # not consistent wit table 27
+            "Gestion du fumier": "M.3.A.2.T31",  # not consistent with table 27
             "Total": "M.3.A.T31",  # not consistent with table 30
         },
         "drop_rows": [0, 1, 2],
@@ -416,7 +416,7 @@ table_defs = {
             ],
         ],
     },
-    "Tableau_34": {  # Émissions directes de N20 dues à la gestion du fumier de 2000 à 2019
+    "Tableau_34": {  # Émissions directes de N20 dues à la gestion du fumier de 2000 à 2019  # codespell:ignore directes
         "tables": [13, 14],
         "rows_to_fix": {},
         "add_coords_defaults": {
@@ -602,7 +602,7 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guetschow.de",
     "title": "Democratic Republic of the Congo. Biennial update report (BUR). BUR1",
-    "comment": "Read fom pdf by Johannes Gütschow",
+    "comment": "Read from pdf by Johannes Gütschow",
     "institution": "UNFCCC",
 }
 
