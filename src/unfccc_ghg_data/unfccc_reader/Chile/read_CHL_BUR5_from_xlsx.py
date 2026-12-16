@@ -163,7 +163,7 @@ if __name__ == "__main__":
         "rights": "",
         "contact": "mail@johannes-guetschow.de.de",
         "title": "Chile: BUR5",
-        "comment": "Read fom xlsx file by Johannes Gütschow",
+        "comment": "Read from xlsx file by Johannes Gütschow",
         "institution": "United Nations Framework Convention on Climate Change (UNFCCC)",
     }
 

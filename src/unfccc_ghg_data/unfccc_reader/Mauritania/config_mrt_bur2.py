@@ -667,7 +667,7 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guetschow.de",
     "title": "République Islamique de Mauritanie - RAPPORT NATIONAL DES INVENTAIRES DES GAZ A EFFET DE SERRE - RNI",
-    "comment": "Read fom pdf file (Mauritania BUR 2 - NIR Annexes - May 2020.pdf) by Johannes Gütschow. ",
+    "comment": "Read from pdf file (Mauritania BUR 2 - NIR Annexes - May 2020.pdf) by Johannes Gütschow. ",
     "institution": "United Nations Framework Convention on Climate Change (UNFCCC)",
 }
 

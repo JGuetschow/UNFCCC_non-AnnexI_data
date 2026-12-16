@@ -275,7 +275,7 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guetschow.de",
     "title": "Devolved Administration GHG Inventory 1990-2022",
-    "comment": "Read fom xlsx file by Johannes Gütschow",
+    "comment": "Read from xlsx file by Johannes Gütschow",
     "institution": "National Atmospheric Emissions Inventory (United Kingdom)",
 }
 

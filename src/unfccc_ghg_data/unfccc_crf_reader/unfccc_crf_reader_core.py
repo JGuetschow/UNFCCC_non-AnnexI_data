@@ -164,7 +164,7 @@ def convert_crf_table_to_pm2if(  # noqa: PLR0912, PLR0913, PLR0915
         "rights": "",
         "contact": "mail@johannes-guetschow.de",
         "title": title,
-        "comment": "Read fom xlsx file by Johannes Gütschow",
+        "comment": "Read from xlsx file by Johannes Gütschow",
         "institution": "United Nations Framework Convention on Climate Change "
         "(www.unfccc.int)",
     }

@@ -355,7 +355,7 @@ meta_data = {
     "contact": "mail@johannes-guestchow.de",
     "title": "Nigeria. Second Biennial Update Report (BUR2) to the United Nations "
     "Framework Convention on Climate Change",
-    "comment": "Read fom pdf by Johannes Gütschow",
+    "comment": "Read from pdf by Johannes Gütschow",
     "institution": "UNFCCC",
 }
 

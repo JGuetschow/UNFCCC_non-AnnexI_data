@@ -2760,7 +2760,7 @@ config_general = {
         "references": "https://unfccc.int/documents/640099",
         "contact": "mail@johannes-guetschow.de",
         "title": "NATIONAL REPORT - Inventory of anthropogenic emissions sources and sinks of greenhouse gases in the Republic of Uzbekistan 1990-2021",
-        "comment": "Read fom pdf file by Johannes Gütschow",
+        "comment": "Read from pdf file by Johannes Gütschow",
         "institution": "United Nations Framework Convention on Climate Change (UNFCCC)",
     },
 }

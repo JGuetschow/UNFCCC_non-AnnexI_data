@@ -714,7 +714,7 @@ meta_data = {
     "rights": "",  # unknown
     "contact": "daniel-busch@climate-resource.de",
     "title": "Mongolia. Biennial update report (BUR). BUR2",
-    "comment": "Read fom pdf by Daniel Busch",
+    "comment": "Read from pdf by Daniel Busch",
     "institution": "UNFCCC",
 }
 

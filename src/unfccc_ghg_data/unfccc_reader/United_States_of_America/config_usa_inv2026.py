@@ -1406,7 +1406,7 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guetschow.de",
     "title": "Greenhouse Gas Inventory and Analysis for the United States",
-    "comment": "Read fom csv files by Johannes Gütschow",
+    "comment": "Read from csv files by Johannes Gütschow",
     "institution": "University of Maryland - Center for Global Sustainability",
 }
 

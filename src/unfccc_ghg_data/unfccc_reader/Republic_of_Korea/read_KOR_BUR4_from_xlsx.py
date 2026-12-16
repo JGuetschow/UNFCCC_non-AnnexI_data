@@ -125,7 +125,7 @@ if __name__ == "__main__":
         "contact": "mail@johannes-guetschow.de.de",
         "title": "Republic of Korea: BUR4 / National Greenhouse Gas Inventory Report "
         "2020",
-        "comment": "Read fom xlsx file by Johannes Gütschow",
+        "comment": "Read from xlsx file by Johannes Gütschow",
         "institution": "United Nations Framework Convention on Climate Change (UNFCCC)",
     }
 

@@ -77,7 +77,7 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guetschow.de",
     "title": "Malaysia - Fourth Biennial Update Report under the UNFCCC",
-    "comment": "Read fom pdf file by Johannes Gütschow",
+    "comment": "Read from pdf file by Johannes Gütschow",
     "institution": "United Nations Framework Convention on Climate Change (UNFCCC)",
 }
 

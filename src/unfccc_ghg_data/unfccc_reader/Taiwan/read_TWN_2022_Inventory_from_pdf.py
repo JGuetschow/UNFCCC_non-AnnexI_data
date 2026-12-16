@@ -84,7 +84,7 @@ if __name__ == "__main__":
         "rights": "",
         "contact": "mail@johannes-guetschow.de",
         "title": "2022 Republic of China - National Greenhouse Gas Report",
-        "comment": "Read fom pdf file and converted to PRIMAP2 format by "
+        "comment": "Read from pdf file and converted to PRIMAP2 format by "
         "Johannes Gütschow",
         "institution": "Republic of China - Environmental Protection Administration",
     }

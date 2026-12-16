@@ -1557,7 +1557,7 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guetschow.de",
     "title": "Thailand. 2024 Biennial Transparency Report (BTR). BTR1.",
-    "comment": "Read fom pdf by Johannes Gütschow",
+    "comment": "Read from pdf by Johannes Gütschow",
     "institution": "UNFCCC",
 }
 

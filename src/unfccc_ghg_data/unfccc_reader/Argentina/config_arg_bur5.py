@@ -64,7 +64,7 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guetschow.de",
     "title": "",
-    "comment": "Read fom pcsv file by Johannes Gütschow",
+    "comment": "Read from pcsv file by Johannes Gütschow",
     "institution": "United Nations Framework Convention on Climate Change (UNFCCC)",
 }
 

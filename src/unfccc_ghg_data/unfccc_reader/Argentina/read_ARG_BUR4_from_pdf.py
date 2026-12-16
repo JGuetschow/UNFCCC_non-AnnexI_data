@@ -176,7 +176,7 @@ if __name__ == "__main__":
         "contact": "mail@johannes-guetschow.de",
         "title": "Cuarto Informe Bienal de Actualización de la República Argentina a "
         "la Convención Marco delas Naciones Unidas Sobre el Cambio Climático",
-        "comment": "Read fom pdf file by Johannes Gütschow",
+        "comment": "Read from pdf file by Johannes Gütschow",
         "institution": "United Nations Framework Convention on Climate Change (UNFCCC)",
     }
 

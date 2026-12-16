@@ -215,7 +215,7 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guetschow.de",
     "title": "National GHG Inventory of Japan, 2024",
-    "comment": "Read fom xlsx file by Johannes Gütschow",
+    "comment": "Read from xlsx file by Johannes Gütschow",
     "institution": "National Institute for Environmental Studies Japan",
 }
 

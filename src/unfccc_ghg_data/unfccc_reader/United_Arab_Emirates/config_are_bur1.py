@@ -83,7 +83,7 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guestchow.de",
     "title": "United Arab Emirates. National Communication (NC). NC 5. Biennial Update Report (BUR). BUR 1.",
-    "comment": "Read fom pdf by Johannes Gütschow",
+    "comment": "Read from pdf by Johannes Gütschow",
     "institution": "UNFCCC",
 }
 

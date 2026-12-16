@@ -200,7 +200,7 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guetschow.de",
     "title": "Greenhouse Gas Emission Inventory of Pakistan for the Year 2011-2012",
-    "comment": "Read fom pdf by Johannes Gütschow",
+    "comment": "Read from pdf by Johannes Gütschow",
     "institution": "Global Change Impact Studies Centre, "
     "Ministry of Climate Change, Islamabad, Pakistan",
 }

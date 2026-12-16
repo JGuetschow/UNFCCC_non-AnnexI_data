@@ -246,7 +246,7 @@ meta_data = {
     "rights": "",
     "contact": "mail@johannes-guestchow.de",
     "title": "Israel. Biennial update report (BUR). BUR2",
-    "comment": "Read fom pdf by Johannes Gütschow",
+    "comment": "Read from pdf by Johannes Gütschow",
     "institution": "UNFCCC",
 }
 

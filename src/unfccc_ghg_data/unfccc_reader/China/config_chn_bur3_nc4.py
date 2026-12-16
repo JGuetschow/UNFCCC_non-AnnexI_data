@@ -154,7 +154,7 @@ config_general = {
         "rights": "",
         "contact": "mail@johannes-guetschow.de",
         "title": "",
-        "comment": "Read fom pdf file by Johannes Gütschow",
+        "comment": "Read from pdf file by Johannes Gütschow",
         "institution": "United Nations Framework Convention on Climate Change (UNFCCC)",
     },
 }
